@@ -1,0 +1,251 @@
+ <!DOCTYPE html>
+<html>
+<head>
+    <title>Website</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+        }
+
+        /* Navbar Styling */
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: #222;
+            padding: 20px 50px;
+            position: fixed;
+            top: 0;
+            width: 100%;
+            z-index: 1000;
+        }
+
+        .logo {
+            color: white;
+            font-size: 26px;
+            font-weight: bold;
+        }
+
+        .navbar ul {
+            display: flex;
+            list-style: none;
+            gap: 30px;
+        }
+
+        .navbar ul li a {
+            color: white;
+            text-decoration: none;
+            font-size: 17px;
+            transition: 0.3s;
+        }
+
+        .navbar ul li a:hover {
+            color: #00bcd4;
+        }
+
+        /* Page Sections */
+        section {
+            height: 100vh;
+            padding: 120px 50px;
+            scroll-margin-top: 70px;
+        }
+ section h1 {
+            font-size: 40px;
+        }
+
+        #about {
+            background-color: #f1f1f1;
+        }
+
+        #services {
+            background-color: #dff6ff;
+        }
+
+        #resume {
+            background-color: #eeeeee;
+        }
+
+        #contact {
+            background-color: #d5f5e3;
+        }
+
+        /* Mobile Responsive */
+        @media (max-width: 600px) {
+            .navbar {
+                padding: 15px;
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            .navbar ul {
+                gap: 15px;
+            }
+
+            .navbar ul li a {
+                font-size: 14px;
+            }
+        }
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        nav {
+            background: #222;
+            padding: 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+        }
+
+        nav h2 {
+            color: white;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+        }
+
+        nav a:hover {
+            color: cyan;
+        }
+
+        section {
+            padding: 100px 40px;
+            min-height: 300px;
+            scroll-margin-top: 70px;
+        }
+
+        #about {
+            background: #f2f2f2;
+        }
+
+        #services {
+            background: #dff6ff;
+        }
+
+        #resume {
+            background: #eeeeee;
+        }
+
+        #contact {
+            background: #d5f5e3;
+        }
+    </style>
+</head>   
+<body>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+
+        <div class="logo">MyLogo</div>
+
+        <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#resume">Resume</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+
+    </nav>
+
+    <!-- About Section -->
+    <section id="about">
+        <h1>About Me</h1>
+        <p>Welcome to my portfolio website.</p>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services">
+        <h1>My Services</h1>
+        <p>Here are the services I provide.</p>
+    </section>
+
+    <!-- Resume Section -->
+    <section id="resume">
+        <h1>My Resume</h1>
+        <p>Here is my education and experience.</p>
+    </section> <!-- Contact Section -->
+    <section id="contact">
+        <h1>Contact Me</h1>
+        <p>Email: example@gmail.com</p>
+    </section>
+    <!-- 1. About Section -->
+    <section id="about">
+        <h1>About Me</h1>
+        <p>
+            Hello! My name is John.
+            I am a web developer and designer.
+            I enjoy creating modern websites.
+        </p>
+    </section>
+
+    <!-- 2. Services Section -->
+    <section id="services">
+        <h1>My Services</h1>
+        <ul>
+            <li>Web Development</li>
+            <li>Web Design</li>
+            <li>Graphic Design</li>
+            <li>Responsive Website Design</li>
+        </ul>
+    </section>
+
+    <!-- 3. Resume Section -->
+    <section id="resume">
+        <h1>My Resume</h1>
+
+        <h3>Education</h3>
+        <p>Bachelor's Degree in Computer Science</p>
+
+        <h3>Skills</h3>
+        <p>HTML, CSS, JavaScript</p>
+
+        <h3>Experience</h3>
+        <p>Frontend Web Development</p>
+    </section>
+
+    <!-- 4. Contact Section -->
+    <section id="contact">
+        <h1>Contact Me</h1>
+
+        <p>Email: example@gmail.com</p>
+        <p>Phone: 0300-1234567</p>
+
+        <form>
+            <input type="text" placeholder="Your Name" required>
+            <br><br>
+
+            <input type="email" placeholder="Your Email" required>
+            <br><br>
+
+            <textarea placeholder="Your Message"></textarea>
+            <br><br>
+
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+
+</body>
+
+
+
+</html>
